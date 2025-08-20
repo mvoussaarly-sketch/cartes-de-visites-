@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Carte de visite</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f0f0;
+    }
+
+    .carte {
+      width: 500px;
+      height: 280px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      position: relative;
+    }
+
+    .entete {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .entete h3 {
+      margin: 0;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .ministere {
+      font-size: 13px;
+      font-weight: bold;
+      margin: 5px 0;
+      text-align: center;
+    }
+
+    .cabinet {
+      font-size: 12px;
+      color: red;
+      font-weight: bold;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .nom {
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      margin: 5px 0;
+    }
+
+    .fonction {
+      text-align: center;
+      font-size: 15px;
+      color: brown;
+      margin-bottom: 20px;
+    }
+
+    .coordonnees {
+      font-size: 13px;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .coordonnees a {
+      color: black;
+      text-decoration: none;
+    }
+
+    .bas {
+      position: absolute;
+      bottom: 15px;
+      right: 20px;
+      font-size: 12px;
+    }
+
+    /* Drapeau */
+    .drapeau {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      width: 65px;
+      height: 40px;
+      background-image: url("https://upload.wikimedia.org/wikipedia/commons/9/92/Flag_of_the_Republic_of_the_Congo.svg");
+      background-size: cover;
+      background-position: center;
+      border: 1px solid #333;
+    }
+
+    /* Blason */
+    .blason {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      width: 45px;
+      height: 55px;
+      background-image: url("https://upload.wikimedia.org/wikipedia/commons/5/56/Coat_of_arms_of_the_Republic_of_the_Congo.svg");
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="carte">
+    <div class="drapeau"></div>
+    <div class="blason"></div>
+
+    <div class="entete">
+      <h3>REPUBLIQUE DU CONGO<br>Unité - Travail - Progrès</h3>
+    </div>
+
+    <div class="ministere">
+      MINISTÈRE DU BUDGET, DES COMPTES PUBLICS<br>
+      ET DU PORTEFEUILLE PUBLIC
+    </div>
+
+    <div class="cabinet">CABINET</div>
+
+    <div class="nom">Juslain MVOUSSA</div>
+    <div class="fonction">Directeur de la Coopération</div>
+
+    <div class="coordonnees">
+      📞 (+242) 06 601 13 13 / 05 536 41 41 <br>
+      📧 <a href="mailto:juslainmvoussa@gmail.com">juslainmvoussa@gmail.com</a>
+    </div>
+
+    <div class="bas">Brazzaville - République du Congo</div>
+  </div>
+</body>
+</html>
+
+ajoute ma carte de visite 
